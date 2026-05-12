@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme {
+  --color-dark: #071B2A;
+  --color-secondary: #0F2A3F;
+  --color-primary: #00E676;
+  --color-accent: #38BDF8;
+  --color-muted: #94A3B8;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+  body {
+    background-color: var(--color-dark);
+    color: white;
+    @apply antialiased selection:bg-primary selection:text-dark;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-dark);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-secondary);
+  border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-accent);
+}
